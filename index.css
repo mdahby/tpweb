@@ -1,0 +1,51 @@
+h1{
+    color: red;
+}
+
+h2{
+    color: blue;
+}
+
+h3{
+    color: brown;    
+}
+
+h4{
+    color: darkgreen
+}
+
+h5{
+    color: red;
+}
+
+h6{
+color: brown;
+}
+
+.p1{
+    color: orange;
+}
+
+.p2{
+    color: purple;
+}
+
+.s1{
+    color: red;
+}
+
+.s2{
+    color: orange;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.m1{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
